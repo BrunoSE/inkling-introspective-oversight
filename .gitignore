@@ -1,0 +1,26 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Secrets & local environment
+.env
+.env.*
+credentials.json
+
+# Large generated datasets, raw rollouts, and per-item eval dumps
+data/
+runs/*/logs.log
+runs/*/code.diff
+results/**/questions/
+results/**/logs/
+results/**/prospective_*.json
+results/**/retrospective_*.json
+
+# OS artifacts
+.DS_Store
