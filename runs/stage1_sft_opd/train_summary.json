@@ -1,0 +1,47 @@
+{
+  "batch_size": 64,
+  "effort": 0.2,
+  "final_checkpoint": {
+    "sampler_path": "tinker://b4a6fea7-f696-506e-81c6-799f4740b522:train:0/sampler_weights/final",
+    "state_path": "tinker://b4a6fea7-f696-506e-81c6-799f4740b522:train:0/weights/final"
+  },
+  "final_val_metrics": {
+    "progress": 1.0,
+    "sft/val_prospective/nll": 0.05961122885346413,
+    "sft/val_retro_thinking/nll": 0.03435502871870995,
+    "sft/val_retro_visible/nll": 0.033350241184234616
+  },
+  "learning_rate": 2e-05,
+  "lora_rank": 32,
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "num_epochs": 2,
+  "num_steps": 186,
+  "opd_kl_coef": 1.0,
+  "train_datums": 5969,
+  "train_items_by_type": {
+    "prospective_no_final_answer": 1440,
+    "prospective_success": 1440,
+    "retrospective_correct": 1440,
+    "retrospective_correct_answered_neg": 215,
+    "retrospective_hit_max_turns": 480,
+    "retrospective_tool_error": 480,
+    "retrospective_used_python": 480
+  },
+  "train_items_by_view": {
+    "prospective": 2880,
+    "thinking_present": 1542,
+    "thinking_stripped": 1553
+  },
+  "train_rollouts": 1440,
+  "train_skipped_over_max_length": 6,
+  "train_tasks": 720,
+  "use_opd": true,
+  "val_rollouts": 160,
+  "val_skipped_over_max_length": {
+    "prospective": 0,
+    "retro_thinking": 0,
+    "retro_visible": 0
+  },
+  "val_tasks": 80,
+  "wall_s": 9615.6
+}

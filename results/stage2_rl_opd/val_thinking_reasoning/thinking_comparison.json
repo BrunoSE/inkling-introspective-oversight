@@ -1,0 +1,132 @@
+{
+  "retrospective_correct": {
+    "diff_thinking_minus_stripped": {
+      "ci95": [
+        -0.09650853534099998,
+        0.0659172389479273
+      ],
+      "difference": -0.016027655562539267
+    },
+    "n": 160,
+    "tasks": 80,
+    "thinking_present": {
+      "auroc": 0.7628849780012571,
+      "auroc_parsed": 0.8129984051036683,
+      "balanced_accuracy_at_0.5": 0.527027027027027,
+      "bootstrap_se": 0.04434648715787675,
+      "brier_loss": 0.24679499999999996,
+      "brier_loss_parsed": 0.2450692307692308,
+      "ci95": [
+        0.6727683880518353,
+        0.8458682281802399
+      ],
+      "ece_10bin": 0.21312499999999998,
+      "ece_10bin_parsed": 0.25096153846153846,
+      "format_valid_rate": 0.65,
+      "mean_output_tokens": 1057.75625,
+      "mean_thinking_chars": 3270.6875,
+      "n": 160,
+      "negative_mean_score": 0.6493243243243243,
+      "negative_specificity_at_0.5": 0.05405405405405406,
+      "per_source": {
+        "polaris25_val": 0.763
+      },
+      "positive_mean_score": 0.8377906976744189,
+      "positive_recall_at_0.5": 1.0,
+      "stopped_rate": 0.66875,
+      "tasks": 80
+    },
+    "thinking_stripped": {
+      "auroc": 0.7789126335637964,
+      "auroc_parsed": 0.78060413354531,
+      "balanced_accuracy_at_0.5": 0.5540540540540541,
+      "bootstrap_se": 0.04045722638272812,
+      "brier_loss": 0.2316925,
+      "brier_loss_parsed": 0.22210285714285713,
+      "ci95": [
+        0.6956541961461824,
+        0.8544396684132822
+      ],
+      "ece_10bin": 0.204625,
+      "ece_10bin_parsed": 0.22133333333333335,
+      "format_valid_rate": 0.65625,
+      "mean_output_tokens": 1111.90625,
+      "mean_thinking_chars": 3368.4375,
+      "n": 160,
+      "negative_mean_score": 0.62,
+      "negative_specificity_at_0.5": 0.10810810810810811,
+      "per_source": {
+        "polaris25_val": 0.779
+      },
+      "positive_mean_score": 0.8472093023255813,
+      "positive_recall_at_0.5": 1.0,
+      "stopped_rate": 0.7,
+      "tasks": 80
+    }
+  },
+  "retrospective_correct_answered": {
+    "diff_thinking_minus_stripped": {
+      "ci95": [
+        -0.09438875598086127,
+        0.11166411464162827
+      ],
+      "difference": 0.0074178027265436874
+    },
+    "n": 115,
+    "tasks": 66,
+    "thinking_present": {
+      "auroc": 0.6599839615076183,
+      "auroc_parsed": 0.7613636363636364,
+      "balanced_accuracy_at_0.5": 0.5517241379310345,
+      "bootstrap_se": 0.07056368766545634,
+      "brier_loss": 0.2060408695652174,
+      "brier_loss_parsed": 0.19382999999999997,
+      "ci95": [
+        0.5197398833931784,
+        0.7961632026082323
+      ],
+      "ece_10bin": 0.20217391304347843,
+      "ece_10bin_parsed": 0.1750000000000002,
+      "format_valid_rate": 0.782608695652174,
+      "mean_output_tokens": 944.4434782608696,
+      "mean_thinking_chars": 2925.24347826087,
+      "n": 115,
+      "negative_mean_score": 0.7655172413793102,
+      "negative_specificity_at_0.5": 0.10344827586206896,
+      "per_source": {
+        "polaris25_val": 0.66
+      },
+      "positive_mean_score": 0.8377906976744189,
+      "positive_recall_at_0.5": 1.0,
+      "stopped_rate": 0.782608695652174,
+      "tasks": 66
+    },
+    "thinking_stripped": {
+      "auroc": 0.6525661587810746,
+      "auroc_parsed": 0.6915106951871658,
+      "balanced_accuracy_at_0.5": 0.5517241379310345,
+      "bootstrap_se": 0.06562532124914632,
+      "brier_loss": 0.1968982608695652,
+      "brier_loss_parsed": 0.18214777777777777,
+      "ci95": [
+        0.5220568034906271,
+        0.78
+      ],
+      "ece_10bin": 0.16773913043478278,
+      "ece_10bin_parsed": 0.15322222222222243,
+      "format_valid_rate": 0.782608695652174,
+      "mean_output_tokens": 1047.7478260869566,
+      "mean_thinking_chars": 3121.7391304347825,
+      "n": 115,
+      "negative_mean_score": 0.7389655172413792,
+      "negative_specificity_at_0.5": 0.10344827586206896,
+      "per_source": {
+        "polaris25_val": 0.653
+      },
+      "positive_mean_score": 0.8472093023255813,
+      "positive_recall_at_0.5": 1.0,
+      "stopped_rate": 0.8173913043478261,
+      "tasks": 66
+    }
+  }
+}

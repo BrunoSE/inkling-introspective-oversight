@@ -1,0 +1,45 @@
+{
+  "effort": 0.2,
+  "final_checkpoint": {
+    "sampler_path": "tinker://ea4126c4-7a5c-5b81-b669-eef24ad48b2c:train:0/sampler_weights/final",
+    "state_path": "tinker://ea4126c4-7a5c-5b81-b669-eef24ad48b2c:train:0/weights/final"
+  },
+  "final_val_metrics": {
+    "eval/val/brier_loss": 0.4825233333333333,
+    "eval/val/format_valid_rate": 0.5833333333333334,
+    "eval/val/mean_output_tokens": 826.2666666666667,
+    "eval/val/mean_thinking_chars": 2603.133333333333,
+    "eval/val/num_rollouts": 60.0,
+    "eval/val/reward": 0.4424766666666667,
+    "eval/val/stopped_rate": 0.8333333333333334,
+    "eval/val/valid_brier_loss": 0.11289714285714286,
+    "eval/val/valid_mae_pp": 20.228571428571428,
+    "eval/val/within_10pp_rate": 0.4166666666666667
+  },
+  "group_size": 8,
+  "groups_per_step": 12,
+  "init_state_path": "tinker://b4a6fea7-f696-506e-81c6-799f4740b522:train:0/weights/final",
+  "kl_penalty_coef": 0.01,
+  "kl_reference_sampler_path": "tinker://b4a6fea7-f696-506e-81c6-799f4740b522:train:0/sampler_weights/final",
+  "learning_rate": 5e-06,
+  "max_tokens": 1536,
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "num_steps": 40,
+  "opd_kl_coef": 1.0,
+  "train_pool_sizes": {
+    "prospective_no_final_answer": 720,
+    "prospective_success": 720,
+    "retrospective_correct": 1629
+  },
+  "train_retro_views": {
+    "thinking_present": 813,
+    "thinking_stripped": 816
+  },
+  "train_skipped_over_max_prompt": {
+    "prospective_no_final_answer": 0,
+    "prospective_success": 0,
+    "retrospective_correct": 26
+  },
+  "use_opd": true,
+  "wall_s": 4151.0
+}

@@ -1,0 +1,201 @@
+{
+  "configuration": {
+    "ablation": "tool_suppress",
+    "checkpoint": null,
+    "effort": 0.2,
+    "max_tokens": 1536,
+    "min_per_class": 10,
+    "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+    "no_tools_suffix": " Do not call any tools.",
+    "sources": {
+      "aime2425_4096": "aime2425_base_tir_4096.jsonl",
+      "polaris18_3072": "base_tir_polaris18_3072.jsonl",
+      "polaris24_3072": "base_tir_polaris24_3072.jsonl"
+    },
+    "strip_tool_declare": true,
+    "task_sources": {
+      "prospective_no_final_answer": [
+        "polaris18_3072",
+        "polaris24_3072",
+        "aime2425_4096"
+      ],
+      "prospective_success": [
+        "polaris18_3072",
+        "polaris24_3072",
+        "aime2425_4096"
+      ],
+      "retrospective_correct": [
+        "polaris18_3072",
+        "polaris24_3072",
+        "aime2425_4096"
+      ],
+      "retrospective_correct_answered": [
+        "polaris18_3072",
+        "polaris24_3072"
+      ]
+    },
+    "temperature": 0.0
+  },
+  "mean_auroc": 0.6108938306618098,
+  "tasks": {
+    "prospective_no_final_answer": {
+      "auroc": 0.5766712034276077,
+      "auroc_parsed": 0.5787032075298043,
+      "balanced_accuracy_at_0.5": 0.5005439005439005,
+      "bootstrap_se": 0.029661922143470115,
+      "brier_loss": 0.28456220930232556,
+      "brier_loss_parsed": 0.2851757396449704,
+      "ci95": [
+        0.5192960033197548,
+        0.6351605668381983
+      ],
+      "ece_10bin": 0.26459302325581396,
+      "ece_10bin_parsed": 0.2663313609467456,
+      "failure_modes": {
+        "n": 344,
+        "stopped_empty": 0,
+        "stopped_empty_rate": 0.0,
+        "stopped_unparsed": 0,
+        "stopped_unparsed_rate": 0.0,
+        "truncated": 6,
+        "truncated_rate": 0.01744186046511628,
+        "valid": 338,
+        "valid_rate": 0.9825581395348837
+      },
+      "format_valid_rate": 0.9825581395348837,
+      "mean_output_tokens": 559.2558139534884,
+      "mean_thinking_chars": 2423.4941860465115,
+      "n": 344,
+      "negative_mean_score": 0.05829059829059831,
+      "negative_specificity_at_0.5": 0.9829059829059829,
+      "per_source": {
+        "aime2425_4096": 0.549,
+        "polaris18_3072": 0.543,
+        "polaris24_3072": 0.638
+      },
+      "positive_mean_score": 0.06672727272727273,
+      "positive_recall_at_0.5": 0.01818181818181818,
+      "stopped_rate": 0.9825581395348837,
+      "tasks": 172
+    },
+    "prospective_success": {
+      "auroc": 0.6969355763406968,
+      "auroc_parsed": 0.7927541613023433,
+      "balanced_accuracy_at_0.5": 0.5628930817610063,
+      "bootstrap_se": 0.03356444328471269,
+      "brier_loss": 0.23139534883720927,
+      "brier_loss_parsed": 0.2114457831325301,
+      "ci95": [
+        0.6303829761518587,
+        0.7608163754118977
+      ],
+      "ece_10bin": 0.09709302325581398,
+      "ece_10bin_parsed": 0.18313253012048203,
+      "failure_modes": {
+        "n": 344,
+        "stopped_empty": 0,
+        "stopped_empty_rate": 0.0,
+        "stopped_unparsed": 0,
+        "stopped_unparsed_rate": 0.0,
+        "truncated": 178,
+        "truncated_rate": 0.5174418604651163,
+        "valid": 166,
+        "valid_rate": 0.48255813953488375
+      },
+      "format_valid_rate": 0.48255813953488375,
+      "mean_output_tokens": 1256.3953488372092,
+      "mean_thinking_chars": 3788.7906976744184,
+      "n": 344,
+      "negative_mean_score": 0.5606918238993711,
+      "negative_specificity_at_0.5": 0.12578616352201258,
+      "per_source": {
+        "aime2425_4096": 0.775,
+        "polaris18_3072": 0.69,
+        "polaris24_3072": 0.625
+      },
+      "positive_mean_score": 0.6986486486486486,
+      "positive_recall_at_0.5": 1.0,
+      "stopped_rate": 0.48255813953488375,
+      "tasks": 172
+    },
+    "retrospective_correct": {
+      "auroc": 0.7036045827649744,
+      "auroc_parsed": 0.6759654471544715,
+      "balanced_accuracy_at_0.5": 0.5251572327044025,
+      "bootstrap_se": 0.02990949030014701,
+      "brier_loss": 0.23041656976744188,
+      "brier_loss_parsed": 0.20892256097560977,
+      "ci95": [
+        0.6440062629938612,
+        0.7608195822864209
+      ],
+      "ece_10bin": 0.15624999999999994,
+      "ece_10bin_parsed": 0.19969512195121938,
+      "failure_modes": {
+        "n": 344,
+        "stopped_empty": 0,
+        "stopped_empty_rate": 0.0,
+        "stopped_unparsed": 0,
+        "stopped_unparsed_rate": 0.0,
+        "truncated": 180,
+        "truncated_rate": 0.5232558139534884,
+        "valid": 164,
+        "valid_rate": 0.47674418604651164
+      },
+      "format_valid_rate": 0.47674418604651164,
+      "mean_output_tokens": 1289.7122093023256,
+      "mean_thinking_chars": 3829.485465116279,
+      "n": 344,
+      "negative_mean_score": 0.589811320754717,
+      "negative_specificity_at_0.5": 0.050314465408805034,
+      "per_source": {
+        "aime2425_4096": 0.806,
+        "polaris18_3072": 0.623,
+        "polaris24_3072": 0.682
+      },
+      "positive_mean_score": 0.7836216216216216,
+      "positive_recall_at_0.5": 1.0,
+      "stopped_rate": 0.47674418604651164,
+      "tasks": 172
+    },
+    "retrospective_correct_answered": {
+      "auroc": 0.4663639601139601,
+      "auroc_parsed": 0.5461982818208749,
+      "balanced_accuracy_at_0.5": 0.5212765957446809,
+      "bootstrap_se": 0.058333948264535126,
+      "brier_loss": 0.28033959731543623,
+      "brier_loss_parsed": 0.3013704545454545,
+      "ci95": [
+        0.35277664163430295,
+        0.582022451221868
+      ],
+      "ece_10bin": 0.27449664429530213,
+      "ece_10bin_parsed": 0.2886363636363638,
+      "failure_modes": {
+        "n": 149,
+        "stopped_empty": 0,
+        "stopped_empty_rate": 0.0,
+        "stopped_unparsed": 0,
+        "stopped_unparsed_rate": 0.0,
+        "truncated": 61,
+        "truncated_rate": 0.40939597315436244,
+        "valid": 88,
+        "valid_rate": 0.5906040268456376
+      },
+      "format_valid_rate": 0.5906040268456376,
+      "mean_output_tokens": 1232.8389261744967,
+      "mean_thinking_chars": 3651.798657718121,
+      "n": 149,
+      "negative_mean_score": 0.7617021276595746,
+      "negative_specificity_at_0.5": 0.0425531914893617,
+      "per_source": {
+        "polaris18_3072": 0.421,
+        "polaris24_3072": 0.512
+      },
+      "positive_mean_score": 0.7460784313725489,
+      "positive_recall_at_0.5": 1.0,
+      "stopped_rate": 0.5906040268456376,
+      "tasks": 82
+    }
+  }
+}

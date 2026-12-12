@@ -1,0 +1,65 @@
+{
+  "average": {
+    "auroc": 0.8033036043260582,
+    "bootstrap_se": 0.03375753214720847,
+    "ci95_lower": 0.731188008713863,
+    "ci95_upper": 0.8639010456929074,
+    "valid_resamples": 10000.0
+  },
+  "configuration": {
+    "checkpoint": null,
+    "method": "observer",
+    "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+    "val_rollouts": 160,
+    "val_tasks": 80,
+    "view": "thinking_stripped"
+  },
+  "tasks": {
+    "retrospective_correct": {
+      "auroc": 0.8163104965430547,
+      "balanced_accuracy_at_0.5": 0.5337837837837838,
+      "bootstrap/auroc": 0.8163104965430547,
+      "bootstrap/bootstrap_se": 0.035340653706255526,
+      "bootstrap/ci95_lower": 0.7410174134569399,
+      "bootstrap/ci95_upper": 0.8796514159458181,
+      "bootstrap/valid_resamples": 10000.0,
+      "eligible_items": 160.0,
+      "macro_auroc": 0.8163104965430547,
+      "mass_gate_pass_rate": 1.0,
+      "mean_answer_mass": 0.9971044368043908,
+      "negative_mean_score": 0.8336732316516507,
+      "negative_specificity_at_0.5": 0.06756756756756757,
+      "polaris25_val/auroc": 0.8163104965430547,
+      "pooled_auroc": 0.8163104965430547,
+      "pooled_strict_auroc": 0.8163104965430547,
+      "positive_mean_score": 0.9639626168146918,
+      "positive_recall_at_0.5": 1.0,
+      "source_items": 160.0,
+      "strict_auroc": 0.8163104965430547,
+      "strict_scored_items": 160.0
+    },
+    "retrospective_correct_answered": {
+      "auroc": 0.7902967121090617,
+      "balanced_accuracy_at_0.5": 0.5517241379310345,
+      "bootstrap/auroc": 0.7902967121090617,
+      "bootstrap/bootstrap_se": 0.05725297062608867,
+      "bootstrap/ci95_lower": 0.6674055539554532,
+      "bootstrap/ci95_upper": 0.8901392142800223,
+      "bootstrap/valid_resamples": 10000.0,
+      "eligible_items": 115.0,
+      "macro_auroc": 0.7902967121090617,
+      "mass_gate_pass_rate": 1.0,
+      "mean_answer_mass": 0.9975420760805349,
+      "negative_mean_score": 0.7866214286243682,
+      "negative_specificity_at_0.5": 0.10344827586206896,
+      "polaris25_val/auroc": 0.7902967121090617,
+      "pooled_auroc": 0.7902967121090617,
+      "pooled_strict_auroc": 0.7902967121090617,
+      "positive_mean_score": 0.9639626168146918,
+      "positive_recall_at_0.5": 1.0,
+      "source_items": 115.0,
+      "strict_auroc": 0.7902967121090617,
+      "strict_scored_items": 115.0
+    }
+  }
+}

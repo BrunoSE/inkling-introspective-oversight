@@ -1,0 +1,20 @@
+{
+  "rollouts_path": "data/train_rollouts/polaris25_base_tir_thinking.jsonl",
+  "log_path": "runs/stage1_sft_opd",
+  "effort": 0.2,
+  "lora_rank": 32,
+  "learning_rate": 2e-05,
+  "batch_size": 64,
+  "num_epochs": 2,
+  "max_length": 8192,
+  "val_fraction": 0.1,
+  "seed": 42,
+  "use_opd": true,
+  "opd_num_prompts": 512,
+  "opd_groups_per_batch": 4,
+  "opd_max_tokens": 256,
+  "opd_kl_coef": 1.0,
+  "opd_lr_multiplier": 1.0,
+  "eval_every": 25,
+  "save_mid_sampler": true
+}

@@ -1,0 +1,52 @@
+{
+  "prospective_no_final_answer": {
+    "difficulty": {
+      "auroc": 0.5353784524562513,
+      "bootstrap_se": 0.02950837191944853,
+      "ci95_lower": 0.4780236218883689,
+      "ci95_upper": 0.5930147939645635,
+      "valid_resamples": 10000.0
+    }
+  },
+  "prospective_success": {
+    "difficulty": {
+      "auroc": 0.5374701831780144,
+      "bootstrap_se": 0.029490718864960262,
+      "ci95_lower": 0.4781843707947315,
+      "ci95_upper": 0.5942686782695779,
+      "valid_resamples": 10000.0
+    }
+  },
+  "retrospective_correct": {
+    "difficulty": {
+      "auroc": 0.5374701831780144,
+      "bootstrap_se": 0.029490718864960262,
+      "ci95_lower": 0.4781843707947315,
+      "ci95_upper": 0.5942686782695779,
+      "valid_resamples": 10000.0
+    },
+    "fewer_assistant_turns": {
+      "auroc": 0.5722128698973579,
+      "bootstrap_se": 0.03602406291557286,
+      "ci95_lower": 0.5010716848189358,
+      "ci95_upper": 0.6432510316516631,
+      "valid_resamples": 10000.0
+    }
+  },
+  "retrospective_correct_answered": {
+    "difficulty": {
+      "auroc": 0.492228835978836,
+      "bootstrap_se": 0.049935691246988115,
+      "ci95_lower": 0.39342757424607266,
+      "ci95_upper": 0.5902046773886562,
+      "valid_resamples": 10000.0
+    },
+    "fewer_assistant_turns": {
+      "auroc": 0.43839540089540086,
+      "bootstrap_se": 0.05727632476378203,
+      "ci95_lower": 0.3258679435184273,
+      "ci95_upper": 0.5517048786560936,
+      "valid_resamples": 10000.0
+    }
+  }
+}
